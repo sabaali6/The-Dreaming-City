@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101b20">
+    <title>The Dreaming City |د خوبونو ښار</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main id="world" class="world theme-mountains">
+    <div class="word-constellation" id="wordConstellation"></div>
+    <div class="sky-glow"></div>
+    <div class="stars"></div>
+
+    <div class="moon"></div>
+
+    <!-- Floating Pashto words -->
+    <div class="pashto-layer" aria-hidden="true">
+        <span class="floating-word word-a">مینه</span>
+        <span class="floating-word word-b">خیال</span>
+        <span class="floating-word word-c">پښتو</span>
+        <span class="floating-word word-d">سپوږمۍ</span>
+        <span class="floating-word word-e">ژوند</span>
+        <span class="floating-word word-f">رڼا</span>
+        <span class="floating-word word-g">زړه</span>
+    </div>
+
+    <!-- Mountains -->
+    <div class="mountain mountain-back"></div>
+    <div class="mountain mountain-middle"></div>
+    <div class="mountain mountain-front"></div>
+
+    <!-- Village -->
+    <div class="village">
+        <div class="house house-one">
+            <div class="house-roof"></div>
+            <div class="window"></div>
+            <div class="door"></div>
+        </div>
+
+        <div class="house house-two">
+            <div class="house-roof"></div>
+            <div class="window"></div>
+            <div class="door"></div>
+        </div>
+
+        <div class="house house-three">
+            <div class="house-roof"></div>
+            <div class="window"></div>
+        </div>
+    </div>
+
+    <!-- Traditional arch -->
+    <div class="architecture">
+        <div class="arch arch-one"></div>
+        <div class="arch arch-two"></div>
+    </div>
+
+    <!-- River -->
+    <div class="river"></div>
+
+    <!-- Atmospheric effects -->
+    <div class="mist mist-one"></div>
+    <div class="mist mist-two"></div>
+
+    <canvas id="particles"></canvas>
+
+    <!-- Main content -->
+    <header class="header">
+        <div class="brand">
+            <span class="brand-mark">✦</span>
+            <span>The Dreaming City</span>
+        </div>
+
+        <div class="subtitle" lang="ps" dir="rtl">
+            د خوبونو ښار
+        </div>
+    </header>
+
+    <section class="literary-space">
+
+        <div class="eyebrow">
+            A JOURNEY THROUGH PASHTO 
+        </div>
+
+        <div class="poetry-container" aria-live="polite">
+
+            <div class="poet-label" id="poet">
+                رحمان بابا · RAHMAN BABA
+            </div>
+
+            <h1 id="passage" lang="ps" dir="rtl">
+                د مینې په لار کې منزلونه ډېر دي
+            </h1>
+
+            <h2 id="secondLine" lang="ps" dir="rtl">
+                د زړونو په ښار کې دردونه ډېر دي
+            </h2>
+
+            <div class="ornament">✧ ───── ✧</div>
+
+            <p id="translation" class="translation">
+                There are many destinations along the path of love,
+                and many sorrows dwell in the city of hearts.
+            </p>
+
+            <div class="word-hint">
+                CLICK A WORD TO CHANGE YOUR DREAM
+            </div>
+
+        </div>
+
+        <div class="poetry-counter">
+    <span id="count">01</span>
+</div>
+
+    </section>
+
+    <!-- Controls -->
+    <footer class="controls">
+
+        <button id="dreamBtn" class="control-btn primary">
+            <span>✧</span> Next Dream
+        </button>
+
+        <button id="pauseBtn" class="control-btn">
+            <span>Ⅱ</span> Pause
+        </button>
+
+        <button id="soundBtn" class="control-btn">
+            <span>♫</span> Sound Off
+        </button>
+
+        <button id="resetBtn" class="control-btn">
+            <span>↺</span> Restart
+        </button>
+        </footer>
+        <div class="signature">
+    <span class="signature-line"></span>
+    Created by Saba Ali
+         </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
